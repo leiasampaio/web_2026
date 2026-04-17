@@ -1,0 +1,243 @@
+@font-face {
+  font-family: 'OfertaDoDia';
+  src: url('fonts/Oferta-do-Dia.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Mozambique';
+  src: url('fonts/Mozambique.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'StackSans';
+  src: url('fonts/StackSansNotch-VariableFont_wght.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CrimsonText-Regular';
+  src: url('fonts/CrimsonText-Regular.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body{
+    
+    margin: 0px;
+    --sb-track-color: #d7dcf8;
+    --sb-thumb-color: #243cbf;
+    --sb-size: 4px;
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 1px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 1px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+      scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+}
+
+.omg{
+    background-image: url(media/ezgif.com-speed.gif);
+    background-size: cover;
+}
+.header{
+    font-family: 'Mozambique';
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    color: aliceblue;
+}
+
+
+
+a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+p{
+    font-family: 'CrimsonText-Regular';
+}
+.header ul, .header li{
+    text-decoration: none;
+    list-style-type: none;
+    display: flex;
+    margin-left: 2em;
+    color: aliceblue;
+    
+}
+
+.flow{
+    width: 90ch;
+    justify-self: center;
+    border-radius: 5px;
+    margin: 20px;
+    padding-top: 0px;
+    padding-bottom: 20px;
+    margin-top: 2px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.latest{
+    font-family: 'CrimsonText-Regular';
+    color: #fff;
+    border: none;
+    text-decoration: none   ;
+    font-weight: normal;
+}
+
+.flow a{
+    color: #e15595;
+    border: none;
+    padding: 5px;
+    width: 300px;
+    border-radius: 2px;
+    background-color: #fff;
+    text-align: center;
+
+}
+article img{
+    max-width: 150px;
+    max-height: 150px;
+    margin-right: 20px;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-radius: 3px;
+}
+
+.all-posts{
+    margin-bottom: 30px;
+    color: #242026!important;
+}
+
+
+article{
+    border-radius: 3px;
+    margin-bottom: 10px;
+    display: flex ;
+    align-items: center;
+    padding: 10px;
+    padding-top: 5px;
+    background-color: #fff;
+    box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+}
+
+article p{
+    width: 500px;
+}
+article h2{
+    width: 600px;
+    font-family: StackSans;
+    color: #772d4e;
+    font-size: 1.2em;
+}
+
+.date a{
+    color: #fff;
+    border: none;
+    padding: 5px;
+    width: 100px;
+    margin-right: 20px;
+    border-radius: 2px;
+    background-image: url(media/ezgif.com-speed.gif);
+    background-size: cover;
+    text-align: center;
+}
+
+.date ul, .date li{
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+    display: flex;
+    justify-content: space-evenly;
+    margin: 0px;
+    padding: 0px;
+    color: #000;
+}
+
+.about{
+    background-color: #fff ;
+    display: flex;
+    align-content: center;
+    justify-content: space-evenly;
+    
+}
+
+.about img{
+    width: 15%;
+    align-self: baseline;
+}
+
+.about p{
+    width: 400px;
+    margin-left: 0pxx;
+    margin-right: 20px;
+    text-align: justify;
+}
+
+.about h2 {
+    font-family: Mozambique;
+    width: 100px;
+    color: #243cbf;
+
+}
+.text{
+    display: flex;
+    align-items: center;
+}
+
+.public-gallery{
+    font-family: 'Mozambique';
+}
+
+.public-gallery h2{
+    text-align: center;
+}
+
+.public-gallery a{
+    display: block;
+    color: lawngreen;
+    font-family: 'CrimsonText-Regular';
+    text-align: center;
+    width: inherit;
+    padding-bottom: 4em;
+    padding-top: 2em;
+
+}
+
+.under-construction{
+    place-self: center;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.under-construction img{
+    width: 50ch;
+    place-self: center;
+    
+}
+
+

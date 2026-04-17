@@ -1,0 +1,274 @@
+@font-face {
+  font-family: 'OfertaDoDia';
+  src: url('fonts/Oferta-do-Dia.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Mozambique';
+  src: url('fonts/Mozambique.otf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'StackSans';
+  src: url('fonts/StackSansNotch-VariableFont_wght.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'CrimsonText-Regular';
+  src: url('fonts/CrimsonText-Regular.ttf');
+  font-weight: normal;
+  font-style: normal;
+}
+
+body {
+  background-color: #dee2e3;
+  margin: 0px;
+  --sb-track-color: #d7dcf8;
+  --sb-thumb-color: #243cbf;
+  --sb-size: 4px;
+}
+
+body::-webkit-scrollbar {
+  width: var(--sb-size);
+}
+
+body::-webkit-scrollbar-track {
+  background: var(--sb-track-color);
+  border-radius: 1px;
+}
+
+body::-webkit-scrollbar-thumb {
+  background: var(--sb-thumb-color);
+  border-radius: 1px;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  body {
+      scrollbar-color: var(--sb-thumb-color)
+                     var(--sb-track-color);
+  }
+}
+
+
+
+
+.main{
+    background-image: url(media/ezgif.com-speed.gif);
+    background-size: cover;
+    width: 120ch;
+    border-radius: 5px;
+    place-self: center;
+    height: 20ch;
+    
+}
+
+.header{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0px;
+  height: 100%;
+  margin-top: 4ch;
+}
+
+.header h1, .header h2{
+  margin: 0px;
+  color: #fff;
+  font-family: 'Mozambique', 'CrimsonText-Regular';
+
+}
+
+.header h2{
+  padding-left: 10px;
+}
+
+
+.home{
+  width: auto;
+  text-align: center;
+  padding-top: 20px;
+  font-size: 1.3em;
+  margin-bottom: 0x;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eeeeee34;
+}
+
+a {
+  text-decoration: none;
+  font-family: 'Mozambique';
+  color: aliceblue;
+}
+
+.header ul,
+.header li {
+  text-decoration: none;
+  list-style-type: none;
+  display: flex;
+  margin-left: 2em;
+  color: aliceblue;
+  font-size: 1.2em;
+
+}
+
+.box {
+  background-color: #fff;
+  width: 100ch;
+  display: flex;
+  place-self: flex-end;
+}
+
+
+article{
+    border-radius: 3px;
+    margin-bottom: 10px;
+    width: 93ch;
+    display: flex ;
+    align-items: center;
+    padding: 10px;
+    padding-top: 5px;
+    background-color: #fff;
+    box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+}
+
+article p{
+    width: auto;
+    text-align: justify;
+}
+article h2{
+    width: 100%;
+    font-family: StackSans;
+    color: #161616;
+    background-color: #772d4ea6;
+    inline-size: fit-content;
+    padding-left: 3px;
+    padding-right: 3px;
+    font-size: 1.4em;
+    margin-bottom: 0px;
+    border-bottom: 1px solid #bdbdbd86;
+}
+.date a{
+    color: #fff;
+    border: none;
+    padding: 5px;
+    width: 15ch;
+    margin-right: 20px;
+    border-radius: 2px;
+    background-image: url(media/ezgif.com-speed.gif);
+    background-size: cover;
+    text-align: center;
+    word-spacing: -6px;
+}
+
+.date ul, .date li{
+    text-decoration: none;
+    list-style-type: none;
+    align-items: center;
+    display: flex;
+    
+    margin: 0px;
+    padding: 0px;
+    color: #000;
+}
+
+.topics{
+  background-color: #242026a4;
+  width: 20ch;
+  height: 29ch;
+  padding: 10px;
+  padding-top: 0px;
+  color: #fff;
+  font-family: 'CrimsonText-Regular';
+  border-radius: 5px;
+
+  margin-left: 10px;
+  position: relative; 
+  top: 1em;
+  box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+}
+
+
+.also{
+   background-color: #242026a4;
+  width: 20ch;
+  height: 20ch;
+  padding: 10px;
+  padding-top: 0px;
+  color: #fff;
+  font-family: 'CrimsonText-Regular';
+  border-radius: 5px;
+  margin-left: 10px;
+  position: relative; 
+  top: 1em;
+  box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+}
+
+.also h3{
+  font-weight: normal;
+  place-self: center;
+  margin-top: 9px;
+  margin-bottom: 3px;
+}
+.topics h3{
+  font-weight: normal;
+  place-self: center;
+  margin-top: 9px;
+  margin-bottom: 3px;
+  font-size: 0.98em;
+}
+
+.each{
+  margin-top: 0px;
+  padding-top: 0px;
+}
+
+.also h3{
+  padding-top: 15px;
+  font-size: 1em;
+}
+
+.also ul, .also li{
+  text-decoration: none;
+  list-style-type: none;
+  padding: 0px;
+  margin: 0px;
+}
+
+.also a{
+  
+  font-family: 'CrimsonText-Regular';
+  
+  color: #fff;
+  font-size: 0.8em;
+  
+}
+.each a{
+  background-color: aliceblue;
+  display: inline-block;
+  border-radius: 20px;
+  color: #242026;
+  padding: 6px;
+  margin-bottom: 10px;
+  box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+}
+
+footer{
+  width: 120ch;
+  background-color: lawngreen;
+  place-self: center;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+  box-shadow: 0px 0px 12px 5px rgba(119, 119, 117, 0.178);
+  margin-top: 2em;
+  padding: 5px;
+}
+
+footer a{
+  font-family: 'CrimsonText-Regular';
+  font-size: 1.2em;
+}
